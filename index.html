@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>☕ OMINA CAFE</h1>
+    <p>Mazali taomlar va yoqimli muhit!</p>
+</header>
+
+<nav>
+    <a href="#menu">Menyu</a>
+    <a href="#popular">Mashhur taomlar</a>
+    <a href="#booking">Stol band qilish</a>
+</nav>
+
+<section id="menu">
+    <h2>Bizning menyu</h2>
+
+    <table>
+        <tr>
+            <th>Taom nomi</th>
+            <th>Tarkibi</th>
+            <th>Narxi</th>
+        </tr>
+        <tr>
+            <td>Osh</td>
+            <td>Guruch, go'sht, sabzi</td>
+            <td>35 000 so'm</td>
+        </tr>
+        <tr>
+            <td>Manti</td>
+            <td>Go'sht, piyoz, xamir</td>
+            <td>30 000 so'm</td>
+        </tr>
+        <tr>
+            <td>Lag'mon</td>
+            <td>Go'sht, sabzavot, xamir</td>
+            <td>32 000 so'm</td>
+        </tr>
+        <tr>
+            <td>Shashlik</td>
+            <td>Mol go'shti, ziravorlar</td>
+            <td>25 000 so'm</td>
+        </tr>
+        <tr>
+            <td>Pizza</td>
+            <td>Pishloq, pomidor, kolbasa</td>
+            <td>55 000 so'm</td>
+        </tr>
+        <tr>
+            <td>Burger</td>
+            <td>Non, go'sht, salat</td>
+            <td>40 000 so'm</td>
+        </tr>
+        <tr>
+            <td>Lavash</td>
+            <td>Go'sht, sous, sabzavot</td>
+            <td>32 000 so'm</td>
+        </tr>
+        <tr>
+            <td>Salat</td>
+            <td>Bodring, pomidor, ko'kat</td>
+            <td>20 000 so'm</td>
+        </tr>
+    </table>
+</section>
+
+<section id="popular">
+    <h2>⭐ Mashhur taomlarimiz</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+            <h3>Pizza</h3>
+            <span>55 000 so'm</span>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+            <h3>Burger</h3>
+            <span>40 000 so'm</span>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500" alt="Shashlik">
+            <h3>Shashlik</h3>
+            <span>25 000 so'm</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="booking">
+    <h2>📅 Stol band qilish</h2>
+
+    <form>
+        <label>Ismingiz:</label>
+        <input type="text" placeholder="Ismingizni kiriting" required>
+
+        <label>Sana:</label>
+        <input type="date" required>
+
+        <label>Odam soni:</label>
+        <input type="number" min="1" max="20" placeholder="Odam soni" required>
+
+        <label>Vaqt:</label>
+        <select required>
+            <option value="">Vaqtni tanlang</option>
+            <option>10:00</option>
+            <option>12:00</option>
+            <option>14:00</option>
+            <option>16:00</option>
+            <option>18:00</option>
+            <option>20:00</option>
+        </select>
+
+        <label>Izoh:</label>
+        <textarea placeholder="Qo'shimcha izoh..."></textarea>
+
+        <button type="submit">Stolni band qilish</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Omina Cafe | Barcha huquqlar himoyalangan</p>
+</footer>
+
+</body>
+</html>   
